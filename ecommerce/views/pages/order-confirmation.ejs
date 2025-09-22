@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido Confirmado - NexShop</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <%- include('../partials/header') %>
+
+    <main>
+        <div class="confirmation-container">
+            <div class="confirmation-icon">✓</div>
+            <h1 class="confirmation-title">Pedido Confirmado!</h1>
+            <p class="order-number">Número do pedido: <span><%= orderNumber %></span></p>
+            <p>Obrigado por comprar na NexShop. Seu pedido foi processado com sucesso.</p>
+            <p>Você receberá um email com os detalhes do seu pedido em breve.</p>
+            <a href="/" class="btn" style="margin-top: 2rem;">Continuar Comprando</a>
+        </div>
+    </main>
+
+    <%- include('../partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "name": "nexshop-security",
+  "version": "1.0.0",
+  "description": "E-commerce completo com sistema de segurança avançado e análise de risco em tempo real",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../dashboard && npm install && cd ../ecommerce && npm install",
+    "start-all": "concurrently \"npm run start-backend\" \"npm run start-dashboard\" \"npm run start-ecommerce\"",
+    "start-backend": "cd backend && npm start",
+    "start-dashboard": "cd dashboard && npm start",
+    "start-ecommerce": "cd ecommerce && npm start",
+    "clean-credentials": "node clean-credentials.js",
+    "test-integration": "node test-integration.sh",
+    "test-api": "cd backend && npm test",
+    "test-security": "cd ecommerce && npm test",
+    "setup": "npm run install-all && npm run clean-credentials",
+    "dev": "npm run start-all",
+    "build": "cd dashboard && npm run build",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "ecommerce",
+    "security",
+    "fraud-detection",
+    "risk-analysis",
+    "nodejs",
+    "react",
+    "mongodb",
+    "jwt",
+    "dashboard",
+    "admin-panel"
+  ],
+  "author": "NexShop Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/nexshop-security.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seu-usuario/nexshop-security/issues"
+  },
+  "homepage": "https://github.com/seu-usuario/nexshop-security#readme",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.0",
+    "prettier": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

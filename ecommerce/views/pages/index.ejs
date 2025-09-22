@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexShop - Portal de E-commerce</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <%- include('../partials/header') %>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Bem-vindo ao NexShop</h1>
+                <p>Sua loja online com segurança avançada para uma experiência de compra tranquila.</p>
+                <a href="#produtos" class="btn">Ver Produtos</a>
+            </div>
+        </section>
+
+        <section id="produtos" class="products">
+            <div class="container">
+                <h2 class="section-title">Nossos Produtos</h2>
+                <div class="product-grid">
+                    <% products.forEach(product => { %>
+                        <div class="product-card">
+                            <img src="/images/<%= product.image %>" alt="<%= product.name %>" class="product-image">
+                            <div class="product-info">
+                                <h3 class="product-name"><%= product.name %></h3>
+                                <p class="product-price">R$ <%= product.price.toFixed(2).replace('.', ',') %></p>
+                                <p class="product-description"><%= product.description %></p>
+                                <a href="/product/<%= product.id %>" class="btn">Ver Detalhes</a>
+                            </div>
+                        </div>
+                    <% }); %>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <%- include('../partials/footer') %>
+</body>
+</html>

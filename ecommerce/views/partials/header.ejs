@@ -1,0 +1,26 @@
+<header>
+    <div class="container header-container">
+        <a href="/" class="logo">Nex<span>Shop</span></a>
+        
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Início</a></li>
+                <% if (typeof user !== 'undefined' && user) { %>
+                    <li><a href="/logout">Sair</a></li>
+                    <li><a href="#"><%= user.name %></a></li>
+                <% } else { %>
+                    <li><a href="/login">Login</a></li>
+                    <li><a href="/register">Cadastro</a></li>
+                <% } %>
+                <li>
+                    <a href="/cart" class="cart-icon">
+                        Carrinho
+                        <% if (typeof cartCount !== 'undefined' && cartCount > 0) { %>
+                            <span class="cart-count"><%= cartCount %></span>
+                        <% } %>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</header>
