@@ -42,14 +42,6 @@ Este projeto foi desenvolvido com a colaboração de uma equipe dedicada de dese
   - Design responsivo e UX
   - Integração com APIs
 
-### Rubens Frederico Garlipp Neto
-- **Papel**: Especialista em Segurança
-- **Contribuições**:
-  - Análise de vulnerabilidades
-  - Implementação de medidas de segurança
-  - Desenvolvimento do sistema de detecção de fraudes
-  - Validação de credenciais e autenticação
-
 ### Priscila de Jesus Gomes
 - **Papel**: Desenvolvedora Full-Stack
 - **Contribuições**:
@@ -106,7 +98,7 @@ Este projeto foi desenvolvido com a colaboração de uma equipe dedicada de dese
 
 ## 📈 **Estatísticas de Contribuição**
 
-- **Total de Contribuidores**: 6
+- **Total de Contribuidores**: 5
 - **Linguagens Utilizadas**: JavaScript, TypeScript, HTML, CSS
 - **Frameworks**: Node.js, Express.js, React.js
 - **Banco de Dados**: MongoDB
