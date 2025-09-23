@@ -254,7 +254,7 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 
 ## 👥 **Equipe**
 
-- **Desenvolvedor Principal**: [Seu Nome](https://github.com/seu-usuario)
+- **Desenvolvedor Principal**: [Cursor.IA](https://github.com/cursor-ai)
 - **Contribuidores**: Veja [CONTRIBUTORS.md](CONTRIBUTORS.md)
 
 ---
